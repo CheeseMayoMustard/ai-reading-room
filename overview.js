@@ -1,6 +1,6 @@
 import {frontierZh} from './frontier-zh.js?v=readingedit1';
 import {teachingPlate, chartText} from './teaching-figures.js?v=readingedit1';
-import {setupExplore} from './explore.js?v=chips1';
+import {setupExplore} from './explore.js?v=silicon2';
 import {setupLearning} from './learning.js?v=readingedit1';
 import {setupBasics} from './basics.js?v=chips1';
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');

@@ -1,4 +1,4 @@
-import {mountCourse} from './course.js?v=chips1';
+import {mountCourse} from './course.js?v=silicon2';
 import {readings,revisitURL,revisitText} from './retrospectives.js?v=retro1';
 const arrow='<span aria-hidden="true" class="editorial-arrow">↗</span>';
 export function setupExplore({papers,conceptCount,onShow}){
